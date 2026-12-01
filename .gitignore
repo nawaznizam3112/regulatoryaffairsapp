@@ -1,8 +1,8 @@
 __pycache__/
 *.py[cod]
 *$py.class
-.env
 .venv/
-env/
 venv/
+env/
 .DS_Store
+.streamlit/secrets.toml
