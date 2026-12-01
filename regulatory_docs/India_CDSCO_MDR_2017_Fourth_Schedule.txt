@@ -1,0 +1,17 @@
+India CDSCO Medical Devices Rules, 2017 (MDR 2017) - Fourth Schedule & Vigilance
+Fourth Schedule - Part II: Essential Principles for Safety and Performance of Medical Devices
+1. General: Medical devices should be designed and manufactured in such a way that, when used under the conditions and for the purposes intended and, where applicable, by virtue of the technical knowledge, experience, education or training of intended users, they will not compromise the clinical condition or the safety of patients, or the safety and health of users or other persons, provided that any risks which may be associated with their use constitute acceptable risks when weighed against the benefits to the patient.
+2. Design and Manufacturing: The solutions adopted by the manufacturer for the design and manufacture of the devices should conform to safety principles, taking account of the generally acknowledged state of the art (ISO 13485 & ISO 14971).
+3. Clinical Evaluation: Every medical device requires clinical evidence, appropriate for its intended use and classification of the device, demonstrating that the device complies with the applicable provisions of the essential principles.
+4. Chemical, Physical and Biological Properties: Devices must be designed to minimize risks posed by contaminants, residues, and leachables (ISO 10993 biocompatibility).
+5. Active Medical Devices & Software: Devices incorporating electronic programmable systems or standalone software (SaMD) must be validated according to the state of the art (IEC 62304) and electrical safety standards (IEC 60601).
+
+CDSCO Classification Rules (First Schedule) & Licensing Forms:
+- Class A (Low Risk): Form MD-3 / MD-5 (Manufacturing) or Form MD-14 / MD-15 (Import) via State Licensing Authority (SLA) / Central Licensing Authority (CLA).
+- Class B (Low-Moderate Risk): Form MD-3 / MD-5 or Form MD-14 / MD-15.
+- Class C (Moderate-High Risk) & Class D (High Risk): Form MD-7 / MD-9 (Manufacturing) or Form MD-14 / MD-15 (Import) via Central Licensing Authority (CLA - CDSCO HQ).
+- Technical Documentation: Device Master File (DMF - Appendix II of Fourth Schedule) and Plant Master File (PMF - Appendix I of Fourth Schedule).
+
+Materiovigilance Programme of India (MvPI) & Adverse Event Reporting (Rule 43 / Fifth Schedule):
+- Serious Adverse Event (Death or serious deterioration): Report to Central Licensing Authority (CLA) / State Licensing Authority (SLA) and MvPI within 10 calendar days (or 48 hours for urgent public health threats).
+- Periodic Safety Update Report (PSUR): Submitted annually for the first 2 years after marketing approval, and every 2 years thereafter.
