@@ -276,7 +276,6 @@ def generate_excel():
         summary_df.to_excel(
             writer, sheet_name="1_Regulatory_Strategy", index=False
         )
-
         dhf_data.to_excel(writer, sheet_name="2_DHF_Traceability", index=False)
 
         risk_df = pd.DataFrame({
@@ -291,11 +290,9 @@ def generate_excel():
             "Status": [risk_status],
         })
         risk_df.to_excel(writer, sheet_name="3_ISO14971_Risk", index=False)
-
         edited_df.to_excel(
             writer, sheet_name="4_Submission_Checklist", index=False
         )
-
         pms_df = pd.DataFrame(
             list(timelines.items()),
             columns=["Incident Category", f"Mandatory Timeline ({market})"],
@@ -309,6 +306,7 @@ def generate_pdf():
     pdf = FPDF()
     pdf.add_page()
 
+    # Header
     pdf.set_font("Helvetica", "B", 16)
     pdf.cell(
         0,
@@ -329,6 +327,7 @@ def generate_pdf():
     )
     pdf.ln(6)
 
+    # Section 1: Strategy & Classification
     pdf.set_font("Helvetica", "B", 12)
     pdf.cell(
         0,
@@ -338,25 +337,19 @@ def generate_pdf():
         new_y="NEXT",
     )
     pdf.set_font("Helvetica", "", 10)
-    pdf.multi_cell(
-        0,
-        6,
-        f"Device Name: {device_name}
-"
-        f"Intended Use: {intended_use}
-"
-        f"Target Jurisdiction: {market}
-"
-        f"Applicable QMS: {current_cfg['qms']}
-"
-        f"Classification: {assigned_class}
-"
-        f"Pathway: {pathway}
-"
+    section1_lines = [
+        f"Device Name: {device_name}",
+        f"Intended Use: {intended_use}",
+        f"Target Jurisdiction: {market}",
+        f"Applicable QMS: {current_cfg['qms']}",
+        f"Classification: {assigned_class}",
+        f"Pathway: {pathway}",
         f"Required Dossier: {current_cfg['tech_doc']}",
-    )
+    ]
+    pdf.multi_cell(0, 6, "\n".join(section1_lines))
     pdf.ln(4)
 
+    # Section 2: Design Control Audit
     pdf.set_font("Helvetica", "B", 12)
     pdf.cell(
         0,
@@ -371,13 +364,12 @@ def generate_pdf():
     ]
     if not gaps.empty:
         for _, row in gaps.iterrows():
-            pdf.multi_cell(
-                0,
-                6,
+            gap_msg = (
                 f"[AUDIT FLAG] {row['User Need ID']} ({row['Requirement']}) -"
                 f" Verification: {row['Verification Protocol']} | Validation:"
-                f" {row['Validation Report']}",
+                f" {row['Validation Report']}"
             )
+            pdf.multi_cell(0, 6, gap_msg)
     else:
         pdf.cell(
             0,
@@ -388,6 +380,7 @@ def generate_pdf():
         )
     pdf.ln(4)
 
+    # Section 3: ISO 14971 Risk Summary
     pdf.set_font("Helvetica", "B", 12)
     pdf.cell(
         0,
@@ -397,17 +390,15 @@ def generate_pdf():
         new_y="NEXT",
     )
     pdf.set_font("Helvetica", "", 10)
-    pdf.multi_cell(
-        0,
-        6,
-        f"Evaluated Hazard: {hazard}
-"
-        f"Initial Risk Score: {init_rpn}/25 -> Mitigation: {control}
-"
+    section3_lines = [
+        f"Evaluated Hazard: {hazard}",
+        f"Initial Risk Score: {init_rpn}/25 -> Mitigation: {control}",
         f"Residual Risk Score: {res_rpn}/25 ({risk_status})",
-    )
+    ]
+    pdf.multi_cell(0, 6, "\n".join(section3_lines))
     pdf.ln(4)
 
+    # Section 4: Submission Readiness
     pdf.set_font("Helvetica", "B", 12)
     pdf.cell(
         0,
@@ -428,6 +419,7 @@ def generate_pdf():
         )
     pdf.ln(4)
 
+    # Section 5: Post-Market Surveillance
     pdf.set_font("Helvetica", "B", 12)
     pdf.cell(
         0,
@@ -437,13 +429,11 @@ def generate_pdf():
         new_y="NEXT",
     )
     pdf.set_font("Helvetica", "", 10)
-    pdf.multi_cell(
-        0,
-        6,
-        f"Selected Scenario: {event_severity}
-"
+    section5_lines = [
+        f"Selected Scenario: {event_severity}",
         f"Mandatory Reporting Timeline: {timelines[event_severity]}",
-    )
+    ]
+    pdf.multi_cell(0, 6, "\n".join(section5_lines))
 
     return bytes(pdf.output())
 
