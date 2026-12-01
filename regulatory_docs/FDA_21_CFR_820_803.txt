@@ -1,16 +1,22 @@
-FDA 21 CFR Part 820 (Quality System Regulation / QMSR Alignment with ISO 13485)
-Section 820.30 Design Controls:
-(a) General. Each manufacturer of any class III or class II device, and the class I devices listed in paragraph (a)(2) of this section, shall establish and maintain procedures to control the design of the device in order to ensure that specified design requirements are met.
-(b) Design and development planning. Each manufacturer shall establish and maintain plans that describe or reference the design and development activities and define responsibility for implementation.
-(c) Design input. Each manufacturer shall establish and maintain procedures to ensure that the design requirements relating to a device are appropriate and address the intended use of the device, including the needs of the user and patient.
-(d) Design output. Each manufacturer shall establish and maintain procedures for defining and documenting design output in terms that allow an adequate evaluation of conformance to design input requirements.
-(e) Design review. Each manufacturer shall establish and maintain procedures to ensure that formal documented reviews of the design results are planned and conducted at appropriate stages of the device's design development.
-(f) Design verification. Each manufacturer shall establish and maintain procedures for verifying the device design. Design verification shall confirm that the design output meets the design input requirements.
-(g) Design validation. Each manufacturer shall establish and maintain procedures for validating the device design. Design validation shall be performed under defined operating conditions on initial production units, lots, or batches, or their equivalents. Design validation shall ensure that devices conform to defined user needs and intended uses and shall include testing of production units under actual or simulated use conditions.
-(h) Design transfer. Each manufacturer shall establish and maintain procedures to ensure that the device design is correctly translated into production specifications.
-(i) Design changes. Each manufacturer shall establish and maintain procedures for the identification, documentation, validation or where appropriate verification, review, and approval of design changes before their implementation.
-(j) Design history file (DHF). Each manufacturer shall establish and maintain a DHF for each type of device. The DHF shall contain or reference the records necessary to demonstrate that the design was developed in accordance with the approved design plan and the requirements of this part.
+US FDA 21 CFR PART 820 (QUALITY SYSTEM REGULATION / QMSR) & PART 803 (MDR)
+========================================================================
+1. 21 CFR 820.30 - Design Controls:
+- Applies to Class II and Class III devices, and select Class I devices (including software).
+- Design and Development Planning (820.30(b)): Establish and maintain plans describing design activities and interfaces.
+- Design Input (820.30(c)): Ensure requirements address intended use, user/patient needs, and incomplete/ambiguous requirements are resolved.
+- Design Output (820.30(d)): Outputs must be verifiable against inputs and identify those essential for proper device functioning.
+- Design Review (820.30(e)): Formal documented reviews at appropriate stages with an independent reviewer.
+- Design Verification (820.30(f)): Confirmation by examination and objective evidence that design outputs meet design inputs.
+- Design Validation (820.30(g)): Confirmation under actual or simulated use conditions that device conforms to user needs and intended uses; includes software validation and risk analysis.
+- Design Transfer (820.30(h)): Translate device design into production specifications.
+- Design Changes (820.30(i)): Identification, documentation, validation/verification, review, and approval before implementation.
+- Design History File (DHF) (820.30(j)): Compilation of records demonstrating design was developed in accordance with the approved design plan.
 
-FDA 21 CFR Part 803 (Medical Device Reporting - MDR):
-- 5-Day Report (803.53): Required within 5 work days after becoming aware that a reportable MDR event necessitates remedial action to prevent an unreasonable risk of substantial harm to the public health.
-- 30-Day Report (803.50): Required within 30 calendar days after receiving or otherwise becoming aware of information that reasonably suggests a marketed device may have caused or contributed to a death or serious injury, or has malfunctioned and would be likely to cause or contribute to a death or serious injury if the malfunction were to recur.
+2. 21 CFR 820.198 - Complaint Files & 820.100 - CAPA:
+- Maintain formal procedures for receiving, reviewing, and evaluating complaints uniformly and timely.
+- Evaluate whether an event represents an MDR reportable event under 21 CFR Part 803.
+- CAPA requires analyzing quality data, investigating causes, verifying/validating corrective actions without adversely affecting finished devices.
+
+3. 21 CFR Part 803 - Medical Device Reporting (MDR):
+- 5-Day Report (803.53): Report within 5 work days after becoming aware that a reportable event necessitates remedial action to prevent an unreasonable risk of substantial harm to the public health.
+- 30-Day Report (803.50): Report within 30 calendar days after becoming aware of information reasonably suggesting a device may have caused or contributed to a death or serious injury, or has malfunctioned and would be likely to cause/contribute to death or serious injury if it recurred.

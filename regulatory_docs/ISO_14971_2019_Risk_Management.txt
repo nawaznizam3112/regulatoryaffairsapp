@@ -1,0 +1,29 @@
+ISO 14971:2019 - APPLICATION OF RISK MANAGEMENT TO MEDICAL DEVICES
+====================================================================
+1. Clause 4 - General Requirements for Risk Management System:
+- Clause 4.2: Top management commitment, policy for determining criteria for risk acceptability.
+- Clause 4.4: Risk Management Plan (scope, lifecycle phases, assignment of responsibilities, review requirements, criteria for risk acceptability, verification activities, post-production info collection).
+- Clause 4.5: Risk Management File (RMF) providing traceability for each identified hazard to risk analysis, risk evaluation, implementation/verification of risk controls, and residual risk evaluation.
+
+2. Clause 5 - Risk Analysis:
+- Clause 5.2: Intended use and reasonably foreseeable misuse documentation.
+- Clause 5.3: Identification of characteristics related to safety (ISO/TR 24971 Annex A questions).
+- Clause 5.4: Identification of hazards and hazardous situations (normal and fault conditions).
+- Clause 5.5: Risk estimation (Severity of harm x Probability of occurrence of harm).
+
+3. Clause 6 - Risk Evaluation:
+- Compare estimated risk for each hazardous situation against the criteria for risk acceptability defined in the Risk Management Plan.
+
+4. Clause 7 - Risk Control:
+- Clause 7.1 - Risk Control Option Analysis (Mandatory Priority Order):
+  1) Inherently safe design and manufacture;
+  2) Protective measures in the medical device itself or in the manufacturing process;
+  3) Information for safety (warnings, contraindications, IFU) and, where appropriate, training to users.
+- Clause 7.2 & 7.3: Implementation and verification of effectiveness of each risk control measure; residual risk evaluation.
+- Clause 7.4 - Benefit-Risk Analysis: Required if residual risk is not judged acceptable using established criteria; gather medical/clinical literature to demonstrate medical benefits outweigh residual risk.
+- Clause 7.5: Review of risks arising from risk control measures (new hazards or altered risks).
+
+5. Clause 8, 9 & 10 - Overall Residual Risk, Review & Post-Production:
+- Clause 8: Evaluation of Overall Residual Risk across all hazards combined.
+- Clause 9: Risk Management Review and Risk Management Report prior to commercial release.
+- Clause 10: Production and post-production activities (actively collect complaints, service data, clinical literature, competitor incidents; feed back into RMF to update risk estimations).

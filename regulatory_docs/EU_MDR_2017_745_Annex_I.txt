@@ -1,15 +1,25 @@
-EU MDR (Regulation (EU) 2017/745) - Annex I: General Safety and Performance Requirements (GSPR)
-Chapter I: General Requirements
-GSPR 1: Devices shall achieve the performance intended by their manufacturer and shall be designed and manufactured in such a way that, during normal conditions of use, they are suitable for their intended purpose. They shall be safe and effective and shall not compromise the clinical condition or the safety of patients, or the safety and health of users or, where applicable, other persons, provided that any risks which may be associated with their use constitute acceptable risks when weighed against the benefits to the patient and are compatible with a high level of protection of health and safety, taking into account the generally acknowledged state of the art.
-GSPR 2: The requirement in this Annex to reduce risks as far as possible means the reduction of risks as far as possible without adversely affecting the benefit-risk ratio.
-GSPR 3: Manufacturers shall establish, implement, document and maintain a risk management system (aligned with EN ISO 14971). Risk management shall be understood as a continuous iterative process throughout the entire lifecycle of a device, requiring regular systematic updating.
-GSPR 4: Risk control measures adopted by manufacturers for the design and manufacture of the devices shall conform to safety principles, taking account of the generally acknowledged state of the art. Manufacturers shall select solutions in the following order of priority: (a) eliminate or reduce risks as far as possible through safe design and manufacture; (b) where appropriate, take adequate protection measures, including alarms if necessary, in relation to risks that cannot be eliminated; and (c) provide information for safety (warnings/precautions/contra-indications) and, where appropriate, training to users.
+EU MDR (REGULATION (EU) 2017/745) - ANNEX I GSPR, ANNEX II & ARTICLE 87
+=======================================================================
+1. Annex I - General Safety and Performance Requirements (GSPR):
+- GSPR 1-9 (Chapter I - General Requirements): Devices must achieve intended performance, be safe and effective, and reduce risks as far as possible (AFAP) without adversely affecting the benefit-risk ratio. Requires documented Risk Management System throughout device lifecycle.
+- GSPR 10-22 (Chapter II - Design and Manufacture):
+  * GSPR 10: Chemical, physical, and biological properties (biocompatibility, toxicity, leachables).
+  * GSPR 11: Infection and microbial contamination (sterility, microbial barrier).
+  * GSPR 14: Construction of devices and interaction with environment (EMC, mechanical/thermal risks).
+  * GSPR 17: Electronic programmable systems & Software (repeatability, reliability, performance, IEC 62304 lifecycle, IT security/cybersecurity).
+  * GSPR 18: Active devices and devices connected to them.
+- GSPR 23 (Chapter III - Information Supplied with the Device): Labels, UDI carrier, Instructions for Use (IFU), residual risks, warnings, and precautions.
 
-Chapter II: Requirements Regarding Design and Manufacture
-GSPR 10: Chemical, physical and biological properties. Devices shall be designed and manufactured in such a way as to ensure that the characteristics and performance requirements referred to in Chapter I are fulfilled, with particular attention to toxicity, biocompatibility (ISO 10993), and compatibility between materials and biological tissues.
-GSPR 17: Electronic programmable systems - devices that incorporate electronic programmable systems and software that are devices in themselves (IEC 62304). Devices shall be designed to ensure repeatability, reliability and performance in line with their intended use. Software shall be developed and manufactured in accordance with the state of the art taking into account the principles of development life cycle, risk management, including information security, verification and validation.
+2. Annex II & III - Technical Documentation:
+- Device description and specification (variants, accessories, UDI-DI, previous/similar generations).
+- Information supplied by manufacturer (labels, IFU in official EU languages).
+- Design and manufacturing information (sites, critical suppliers, design stages).
+- GSPR Checklist mapping each GSPR to harmonized standards / Common Specifications and controlled evidence documents.
+- Benefit-risk analysis and risk management file (ISO 14971).
+- Product verification and validation (biocompatibility, electrical safety/EMC, software V&V, clinical evaluation report per Art. 61 & Annex XIV).
+- Annex III: Post-Market Surveillance (PMS) Plan, PSUR (Class IIa, IIb, III), and PMCF Plan/Evaluation Report.
 
-EU MDR Article 87 (Reporting of Serious Incidents and Field Safety Corrective Actions):
-- Serious public health threat: Immediately, and not later than 2 days after the manufacturer becomes aware of that threat.
-- Death or unanticipated serious deterioration in a person's state of health: Immediately after the manufacturer has established or as soon as it suspects a causal relationship between the device and the serious incident, but not later than 10 days after the date on which the manufacturer becomes aware of the serious incident.
-- Any other serious incident: Immediately and not later than 15 days after the manufacturer becomes aware of the serious incident.
+3. Article 87 - Reporting of Serious Incidents and Field Safety Corrective Actions (FSCA):
+- Serious public health threat: Immediately, and not later than 2 calendar days after awareness.
+- Death or unanticipated serious deterioration in state of health: Immediately, and not later than 10 calendar days after awareness.
+- Other serious incidents: Immediately, and not later than 15 calendar days after awareness.

@@ -1,0 +1,28 @@
+ISO 13485:2016 - MEDICAL DEVICES QUALITY MANAGEMENT SYSTEMS (CLAUSE SUMMARY)
+==============================================================================
+1. Clause 4 - Quality Management System:
+- Clause 4.1: Establish, document, implement, and maintain a QMS; apply a risk-based approach to control processes; validate computer software used in the QMS (4.1.6).
+- Clause 4.2.3 - Medical Device File (MDF): Establish and maintain a file for each medical device type/family containing general description, intended use, labels/IFU, product specifications, manufacturing/packaging/storage procedures, measurement/monitoring procedures, and installation/servicing requirements.
+- Clause 4.2.4 & 4.2.5: Control of documents and control of records (retention at least for lifetime of device, not less than 2 years from release).
+
+2. Clause 7.3 - Design and Development:
+- Clause 7.3.2: Design and development planning (stages, review/V&V activities, responsibilities, traceability).
+- Clause 7.3.3: Design and development inputs (functional, performance, usability, safety, regulatory requirements, outputs of risk management).
+- Clause 7.3.4: Design and development outputs (meet input requirements, provide purchasing/production info, contain acceptance criteria, specify essential characteristics).
+- Clause 7.3.5: Design and development review.
+- Clause 7.3.6: Design and development verification (record verification plans, methods, acceptance criteria, results, and conclusions).
+- Clause 7.3.7: Design and development validation (clinical evaluation / performance evaluation, validation on representative product prior to release).
+- Clause 7.3.8: Design and development transfer to manufacturing.
+- Clause 7.3.9: Control of design and development changes (evaluate effect on constituent parts, product in process/delivered, risk management inputs/outputs, and regulatory approvals).
+- Clause 7.3.10: Design and development files (DHF).
+
+3. Clause 7.4 & 7.5 - Purchasing & Production Controls:
+- Clause 7.4: Supplier evaluation and selection based on risk; purchasing information and verification of purchased product.
+- Clause 7.5.6: Validation of processes for production and service provision (IQ, OQ, PQ) where output cannot be verified by subsequent monitoring/measurement; software validation for production processes (7.5.6).
+- Clause 7.5.8 & 7.5.9: Identification, UDI, and Traceability (mandatory traceability for implantable devices).
+
+4. Clause 8 - Measurement, Analysis and Improvement:
+- Clause 8.2.1: Feedback gathering from production and post-production activities as input to risk management.
+- Clause 8.2.2: Complaint handling (timely investigation, justification if not investigated, evaluation for regulatory reporting).
+- Clause 8.2.3: Reporting to regulatory authorities (adverse events and advisory notices).
+- Clause 8.5.2 & 8.5.3: Corrective Action (CAPA) and Preventive Action with verification of effectiveness.

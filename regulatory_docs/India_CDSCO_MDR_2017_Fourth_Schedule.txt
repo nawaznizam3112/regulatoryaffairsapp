@@ -1,17 +1,21 @@
-India CDSCO Medical Devices Rules, 2017 (MDR 2017) - Fourth Schedule & Vigilance
-Fourth Schedule - Part II: Essential Principles for Safety and Performance of Medical Devices
-1. General: Medical devices should be designed and manufactured in such a way that, when used under the conditions and for the purposes intended and, where applicable, by virtue of the technical knowledge, experience, education or training of intended users, they will not compromise the clinical condition or the safety of patients, or the safety and health of users or other persons, provided that any risks which may be associated with their use constitute acceptable risks when weighed against the benefits to the patient.
-2. Design and Manufacturing: The solutions adopted by the manufacturer for the design and manufacture of the devices should conform to safety principles, taking account of the generally acknowledged state of the art (ISO 13485 & ISO 14971).
-3. Clinical Evaluation: Every medical device requires clinical evidence, appropriate for its intended use and classification of the device, demonstrating that the device complies with the applicable provisions of the essential principles.
-4. Chemical, Physical and Biological Properties: Devices must be designed to minimize risks posed by contaminants, residues, and leachables (ISO 10993 biocompatibility).
-5. Active Medical Devices & Software: Devices incorporating electronic programmable systems or standalone software (SaMD) must be validated according to the state of the art (IEC 62304) and electrical safety standards (IEC 60601).
+INDIA CDSCO MEDICAL DEVICES RULES (MDR) 2017 - CLASSIFICATION, FOURTH SCHEDULE & MVPI
+=====================================================================================
+1. Risk Classification (First Schedule):
+- Class A: Low risk (e.g., surgical dressings, non-active tongue depressors).
+- Class B: Low to moderate risk (e.g., active monitoring devices, hypodermic needles, suction equipment).
+- Class C: Moderate to high risk (e.g., ventilators, orthopedic implants, diagnostic X-ray).
+- Class D: High risk (e.g., implantable pacemakers, heart valves, drug-eluting stents).
 
-CDSCO Classification Rules (First Schedule) & Licensing Forms:
-- Class A (Low Risk): Form MD-3 / MD-5 (Manufacturing) or Form MD-14 / MD-15 (Import) via State Licensing Authority (SLA) / Central Licensing Authority (CLA).
-- Class B (Low-Moderate Risk): Form MD-3 / MD-5 or Form MD-14 / MD-15.
-- Class C (Moderate-High Risk) & Class D (High Risk): Form MD-7 / MD-9 (Manufacturing) or Form MD-14 / MD-15 (Import) via Central Licensing Authority (CLA - CDSCO HQ).
-- Technical Documentation: Device Master File (DMF - Appendix II of Fourth Schedule) and Plant Master File (PMF - Appendix I of Fourth Schedule).
+2. Licensing Forms (CDSCO SUGAM Portal):
+- Form MD-3 / MD-4: Application for grant of license to manufacture for sale or distribution of Class A/B (MD-3) or Class C/D (MD-4) medical devices.
+- Form MD-5 / MD-6: License issued to manufacture Class A/B (MD-5 via State Licensing Authority) or Class C/D (MD-6 via Central Licensing Authority).
+- Form MD-14 / MD-15: Application (MD-14) and Import License (MD-15) for importing medical devices into India via Authorized Indian Agent.
 
-Materiovigilance Programme of India (MvPI) & Adverse Event Reporting (Rule 43 / Fifth Schedule):
-- Serious Adverse Event (Death or serious deterioration): Report to Central Licensing Authority (CLA) / State Licensing Authority (SLA) and MvPI within 10 calendar days (or 48 hours for urgent public health threats).
-- Periodic Safety Update Report (PSUR): Submitted annually for the first 2 years after marketing approval, and every 2 years thereafter.
+3. Fourth Schedule - Essential Principles & Dossier Requirements:
+- Part I: General Essential Principles of Safety and Performance (safety, intended performance, risk minimization, chemical/physical/biological safety, electrical/software safety, labeling).
+- Part II: Device Master File (DMF) covering executive summary, device description, design verification & validation, clinical evidence, risk analysis (ISO 14971), stability, and sterilization validation.
+- Part III: Plant Master File (PMF) detailing manufacturing facility, QMS (Fifth Schedule / ISO 13485), equipment, utilities, and quality control procedures.
+
+4. Post-Market Surveillance & Materiovigilance Programme of India (MvPI):
+- Serious Adverse Events (death, life-threatening injury, hospitalization, permanent impairment): Report to Licensing Authority and MvPI within 10 calendar days (48 hours for serious public health threats).
+- Periodic Safety Update Report (PSUR): Submitted every 6 months for the first 2 years after approval, and annually for the subsequent 2 years.

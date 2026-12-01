@@ -1,0 +1,25 @@
+IEC 62304:2006+A1:2015 - MEDICAL DEVICE SOFTWARE LIFECYCLE PROCESSES
+=====================================================================
+1. Clause 4.3 - Software Safety Classification:
+- Class A: No injury or damage to health is possible from software failure.
+- Class B: Non-serious injury is possible from software failure.
+- Class C: Death or serious injury is possible from software failure.
+- Note: Software system inherits the highest safety class of its software items unless segregated by hardware/software architecture that prevents propagation of failure.
+
+2. Clause 5 - Software Development Process:
+- Clause 5.1: Software development planning (lifecycle model, deliverables, traceability, configuration management, problem resolution).
+- Clause 5.2: Software requirements analysis (functional, performance, interfaces, cybersecurity, risk control measures implemented in software).
+- Clause 5.3: Software architectural design (required for Class B and C; decompose into software items, specify interfaces, identify SOUP).
+- Clause 5.4: Software detailed design (required for Class B and C; refine software units).
+- Clause 5.5: Software unit implementation and verification (unit testing, static code analysis, coding standards; mandatory verification criteria for Class B and C).
+- Clause 5.6: Software integration and integration testing.
+- Clause 5.7: Software system testing (verify all software requirements, traceability from requirements to tests).
+- Clause 5.8: Software release (archive code/environment, document known residual anomalies, verify all verification activities completed).
+
+3. Clause 6 & 7 - Software Maintenance & Software Risk Management:
+- Clause 6: Software maintenance plan, problem/modification analysis, change release.
+- Clause 7: Identify software items that could contribute to a hazardous situation, identify potential causes (including SOUP failures), implement and verify software risk control measures.
+
+4. Clause 8 & 9 - Configuration Management (SOUP) & Problem Resolution:
+- Clause 8.1.2 - SOUP (Software of Unknown Provenance): Identify title, manufacturer, unique version/release; specify functional and performance requirements for SOUP; verify hardware/software environment needed to support SOUP; evaluate published anomaly lists for SOUP (Class B and C).
+- Clause 9: Software problem resolution process (problem reports, investigation, trend analysis, change control).
